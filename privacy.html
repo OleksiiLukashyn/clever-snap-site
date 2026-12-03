@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy policy — CleverSnap</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <p><a href="./">← CleverSnap</a></p>
+      <h1>Privacy policy</h1>
+      <p class="muted">Last updated: 3 December 2026</p>
+
+      <p class="lead">
+        CleverSnap runs entirely on your computer. Its developer operates no servers and receives none of your data.
+      </p>
+
+      <h2>What the app handles</h2>
+      <ul>
+        <li>
+          <strong>Screenshots and screen recordings</strong> that you take. They stay on your computer until you choose
+          to upload one.
+        </li>
+        <li>
+          <strong>Google account access.</strong> When you connect Google Drive, Google gives the app an access token
+          and your account's email address. The email address is shown in the app's settings so that you can see which
+          account is connected.
+        </li>
+      </ul>
+
+      <h2>How Google user data is used</h2>
+      <p>
+        CleverSnap requests a single Google permission,
+        <code>https://www.googleapis.com/auth/drive.file</code>. With it the app can only see and manage the files and
+        the folder that it created itself. It uses this access to:
+      </p>
+      <ul>
+        <li>create one folder for your captures in your Google Drive;</li>
+        <li>upload the screenshots and recordings you choose to upload into that folder;</li>
+        <li>if you keep that option on, make an uploaded file viewable by anyone who has its link;</li>
+        <li>read the link of the uploaded file, to copy it to your clipboard.</li>
+      </ul>
+      <p>The app does not read, change or delete any other file in your Google Drive, and it has no access to them.</p>
+
+      <h2>Where data is stored</h2>
+      <ul>
+        <li>
+          The Google access token is stored only on your computer, encrypted with the operating system's own protection
+          (DPAPI on Windows, Keychain on macOS).
+        </li>
+        <li>Settings and the list of recent captures are stored in the app's local data folder.</li>
+        <li>Uploaded files are stored in your Google Drive, under your Google account and Google's terms.</li>
+      </ul>
+
+      <h2>Sharing</h2>
+      <p>
+        CleverSnap does not sell, transfer or share your data with anyone. It contains no analytics, advertising or
+        telemetry. The only network connections it makes are to Google, to sign you in and to upload the files you
+        asked it to upload.
+      </p>
+      <p>
+        CleverSnap's use of information received from Google APIs adheres to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.
+      </p>
+
+      <h2>Removing your data</h2>
+      <ul>
+        <li>Choose <em>Sign out</em> in the app's Google Drive settings to revoke its access and delete the stored token.</li>
+        <li>
+          You can also remove the app's access at any time in your
+          <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.
+        </li>
+        <li>Uploaded files remain yours: delete them in Google Drive whenever you like.</li>
+        <li>Uninstalling the app and deleting its data folder removes everything it stored locally.</li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p>
+        Questions about this policy:
+        <a href="https://github.com/OleksiiLukashyn/clever-snap-site/issues">open an issue on GitHub</a>.
+      </p>
+
+      <footer>
+        <a href="./">Home</a>
+      </footer>
+    </main>
+  </body>
+</html>
